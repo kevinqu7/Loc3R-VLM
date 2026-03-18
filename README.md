@@ -25,10 +25,13 @@
   </a>
 </p>
 
+<p align="center">
 We introduce Loc3R-VLM, a novel framework that equips 2D VLMs with advanced 3D spatial understanding capabilities from video. Inspired by human cognition, it builds an internal cognitive map of the global environment while explicitly modeling an agent’s position and orientation. By jointly capturing global layout and egocentric state, the model excels at two core tasks: language-driven localization and viewpoint-aware 3D reasoning.
+</p>
+
 
 <p align="center">
-  <img src="./assets/teaser.png" width="100%">
+  <img src="./assets/teaser.png" width="70%">
 </p>
 
 ## 🚧 Code Release
