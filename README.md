@@ -39,14 +39,14 @@ We introduce Loc3R-VLM, a novel framework that equips 2D VLMs with advanced 3D s
 ⏳ We are currently preparing the codebase for release. Stay tuned!
 
 ## Citation
-
+If you find our work useful, please consider citing: 
 ```bibtex
 @misc{qu2026loc3rvlm,
-      title={Loc3R-VLM: Language-based Localization and 3D Reasoning with Vision-Language Models}, 
-      author={Kevin Qu and Haozhe Qi and Mihai Dusmanu and Mahdi Rad and Rui Wang and Marc Pollefeys},
-      year={2026},
-      eprint={xxx},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={[https://arxiv.org/abs/xxx](https://arxiv.org/abs/xxx)}, 
-}
+    title={Loc3R-VLM: Language-based Localization and 3D Reasoning with Vision-Language Models},
+    author={Kevin Qu and Haozhe Qi and Mihai Dusmanu and Mahdi Rad and Rui Wang and Marc Pollefeys},
+    year={2026},
+    eprint={2603.18002},
+    archivePrefix={arXiv},
+    primaryClass={cs.CV},
+    url={https://arxiv.org/abs/2603.18002}
+  }
