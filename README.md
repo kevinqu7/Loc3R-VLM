@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/xxx">
+  <a href="https://arxiv.org/abs/2603.18002">
     <img src="https://img.shields.io/badge/arXiv-blue?logo=arxiv&color=%23B31B1B" alt="arXiv">
   </a>
   <a href="https://kevinqu7.github.io/loc3r-vlm">
