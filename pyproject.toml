@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loc3r_vlm"
+version = "0.1.0"
+description = "Loc3R-VLM: Language-based Localization and 3D Reasoning with Vision-Language Models"
+readme = "README.md"
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+]
+
+[tool.setuptools.packages.find]
+include = ["loc3r_vlm*"]
+exclude = [
+    "assets*",
+    "CUT3R*",
+    "data*",
+    "scripts*",
+    "tests*",
+    "thinking_in_space*",
+    "wandb*",
+]
+
+[tool.wheel]
+exclude = [
+    "assets*",
+    "CUT3R*",
+    "data*",
+    "scripts*",
+    "tests*",
+    "thinking_in_space*",
+    "wandb*",
+]

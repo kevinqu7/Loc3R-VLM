@@ -1,0 +1,5 @@
+-r requirements.txt
+deepspeed==0.19.4
+rich
+trl==0.11.4
+wandb

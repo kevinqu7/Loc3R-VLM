@@ -1,0 +1,19 @@
+datasets:
+  - json_path: data/training/scanqa_train.json
+    sampling_strategy: "all"
+  - json_path: data/training/sqa3d_train.json
+    sampling_strategy: "all"
+  - json_path: data/training/msqa_scannet_train.json
+    sampling_strategy: "first:52%"
+  - json_path: data/training/vlm3r_scannet_qa_train.json
+    sampling_strategy: "all"
+  - json_path: data/training/vlm3r_scannet_routeplan_train.json
+    sampling_strategy: "all"
+  - json_path: data/training/vlm3r_scannetpp_qa_train.json
+    sampling_strategy: "first:34%"
+  - json_path: data/training/vlm3r_scannetpp_routeplan_train.json
+    sampling_strategy: "all"
+  - json_path: data/training/vlm3r_arkitscenes_routeplan_train.json
+    sampling_strategy: "all"
+  - json_path: data/training/vsibench10k_train.json
+    sampling_strategy: "all"

@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.egg-info/
+*.so
+build/
+
+# Datasets and released annotations are downloaded here, never committed.
+data/
+
+results/
+checkpoints/
+thinking_in_space/logs/
+wandb/
+*.log
+
+temp_to_delete/
+CUT3R/**/*.pth
+loc3r-vlm-llava/
+*.safetensors
+
+.vscode/
+.idea/
+.DS_Store
+

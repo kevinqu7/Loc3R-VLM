@@ -1,0 +1,15 @@
+datasets==2.16.1
+evaluate==0.4.3
+hf_transfer==0.1.9
+jsonlines
+loguru
+pandas
+pytablewriter
+sacrebleu
+scikit-learn
+sqlitedict==2.1.0
+tenacity==8.3.0
+tiktoken
+tqdm-multiprocess
+zss
+zstandard
